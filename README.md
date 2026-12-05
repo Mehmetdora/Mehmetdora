@@ -1,9 +1,9 @@
 
 Hi , I am Mehmet
 
-I am a Computer Engineering student at Cukurova University with strong focus on Embedded Systems. I actively develop projects using STM32 and bare-metal programming, working with peripherals, real-time systems, and hardware-software interaction.
+I am a Computer Engineer graduated at Cukurova University with strong focus on Software and Embedded Systems. I actively develop projects using Backend systems(Laravel-Java-PostgreSQL-VPS servers), MCUs & Iot, Embedded Linux and bare-metal programming, working with hardware-software interaction.
 
-I love working close to the hardware, controlling somethings, optimizing performance and make sense of data.
+I love working close to the hardware, controlling somethings remotely, optimizing performance and make sense of data.
 
 - <b>My [Personal Website](https://www.mehmetdora.me/), take a look at this too(all about me here). </b>
 ---
